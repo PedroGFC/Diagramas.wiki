@@ -16,5 +16,4 @@ Como administrador de rede, eu quero um sistema de gerenciamento de inventário 
 
 ## Diagrama de pacotes
 
-
-
+<img width="417" alt="image" src="https://github.com/PedroGFC/Diagramas/assets/95487137/b22063c6-04e0-4704-b495-51f407675a0d">
