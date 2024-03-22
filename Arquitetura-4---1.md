@@ -1,3 +1,9 @@
+## Integrantes:
+
+**Pedro Catarino - 10395215**
+
+**Rafael Yun - 10313890**
+
 ## Estória do usuário
 
 Como administrador de rede, eu quero um sistema de gerenciamento de inventário que seja fácil de usar, para que eu possa eficientemente adicionar, monitorar e gerenciar dispositivos de rede, mantendo a infraestrutura organizada e operacional.
