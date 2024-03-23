@@ -16,7 +16,7 @@ Como administrador de rede, eu quero um sistema de gerenciamento de inventário 
 
 **Usabilidade:** Deve ser fácil de usar, com interface intuitiva. Sem a necessidade de extensos treinamentos
 
-## Diagrama de classes
+## Diagrama de casos de uso
 
 <img width="251" alt="image" src="https://github.com/PedroGFC/Diagramas/assets/95487137/be616706-30ee-42f6-8dec-11126d9a0f60">
 
@@ -28,3 +28,6 @@ Como administrador de rede, eu quero um sistema de gerenciamento de inventário 
 
 <img width="576" alt="image" src="https://github.com/PedroGFC/Diagramas/assets/95487137/d10be301-c87c-43c1-b0b5-1b2eaf2334dd">
 
+## Diagrama de Classes
+
+<img width="602" alt="image" src="https://github.com/PedroGFC/Diagramas/assets/95487137/6e45a3a7-0267-4c47-a857-ddf557ebe334">
